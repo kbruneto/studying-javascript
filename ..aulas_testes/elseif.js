@@ -1,4 +1,4 @@
-hora = 18;
+hora = 12;
 
 if (hora > 0 && hora <= 11) {
   console.log("bom dia");
