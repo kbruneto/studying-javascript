@@ -17,7 +17,7 @@ Pessoa.prototype.nomeCompleto = function () {
 const pessoa1 = new Pessoa("Kaique", "Roberto");
 const pessoa2 = new Pessoa("Roberto", "Duarte");
 
-console.log(pessoa1.nomeCompleto());
+console.log(pessoa2.nomeCompleto());
 
 // isso melhora a performance pois a 'Pessoa' não tem mais que criar o método
 // ela simplesmente usa o método do pai, CASO seja chamado.. não é criado
